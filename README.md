@@ -30,7 +30,7 @@ I shoot photos and build small web projects. Most of my work starts as "huh, how
 
 ## Now playing
 
-![Discord status](https://discord.ivl.is/widget/music/845125407447187486?horizontal=1&hideControls=1&npLabel=Now+Playing%3F&offLabel=Sleeping...&statusLabel=Sleeping%21&idleMsg=PixelAxolotl)
+[![Now playing](https://server.tail5a80e5.ts.net/now-playing.svg)](https://pixel.runs-on.dev)
 
 ---
 
