@@ -30,7 +30,7 @@ I shoot photos and build small web projects. Most of my work starts as "huh, how
 
 ## Now playing
 
-[![Now playing](https://server.tail5a80e5.ts.net/now-playing.svg?v=2)](https://pixel.runs-on.dev)
+[![Now playing](https://server.tail5a80e5.ts.net/now-playing.svg?v=3)](https://pixel.runs-on.dev)
 
 </div>
 
@@ -42,12 +42,6 @@ I shoot photos and build small web projects. Most of my work starts as "huh, how
 [![Latest activity](https://server.tail5a80e5.ts.net/github.svg?v=1)](https://github.com/PixelAxolotl)
 
 ---
-
-## GitHub stats
-
-![PixelAxolotl's GitHub stats](https://github-readme-stats.vercel.app/api?username=PixelAxolotl&show_icons=true&theme=tokyonight&hide_border=true)
-
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=PixelAxolotl&layout=compact&theme=tokyonight&hide_border=true)
 
 ---
 
