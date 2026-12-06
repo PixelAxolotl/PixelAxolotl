@@ -35,6 +35,12 @@ I shoot photos and build small web projects. Most of my work starts as "huh, how
 ---
 
 
+## Latest activity
+
+[![Latest activity](https://server.tail5a80e5.ts.net/github.svg?v=1)](https://github.com/PixelAxolotl)
+
+---
+
 ## GitHub stats
 
 ![PixelAxolotl's GitHub stats](https://github-readme-stats.vercel.app/api?username=PixelAxolotl&show_icons=true&theme=tokyonight&hide_border=true)
