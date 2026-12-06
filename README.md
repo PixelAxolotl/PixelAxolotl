@@ -30,7 +30,7 @@ I shoot photos and build small web projects. Most of my work starts as "huh, how
 
 ## Now playing
 
-[![Now playing](https://server.tail5a80e5.ts.net/now-playing.svg)](https://pixel.runs-on.dev)
+[![Now playing](https://server.tail5a80e5.ts.net/now-playing.svg?v=1)](https://pixel.runs-on.dev)
 
 ---
 
